@@ -33,7 +33,7 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@nuxt/ui": "4.13.2",
+    "@nuxt/ui": "4.13.3",
     "@nuxtjs/i18n": "^10.8.0"
   }
 }
